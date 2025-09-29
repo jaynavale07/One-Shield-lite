@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Web Server", "status": "Healthy" },
+  { "id": 2, "name": "Database", "status": "At Risk" },
+  { "id": 3, "name": "Application Server", "status": "Healthy" }
+]
